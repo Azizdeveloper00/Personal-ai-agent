@@ -1,0 +1,64 @@
+.field {
+  min-width: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.field__label {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+}
+
+.field__control {
+  width: 100%;
+  min-height: 2.5rem;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--surface-secondary);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+}
+
+.field__control::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+
+.field__control:hover:not(:disabled) {
+  border-color: var(--border-strong);
+}
+
+.field__control:focus-visible {
+  border-color: var(--border-focus);
+}
+
+.field__control:disabled {
+  border-color: var(--border-subtle);
+  background: var(--surface-primary);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+.field__control--error,
+.field__control--error:hover:not(:disabled) {
+  border-color: var(--danger);
+}
+
+.field__control--textarea {
+  min-height: 6rem;
+  padding-block: var(--space-3);
+  resize: vertical;
+}
+
+.field__message {
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-normal);
+}
+
+.field__message--error {
+  color: var(--danger);
+}

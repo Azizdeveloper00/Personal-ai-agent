@@ -1,0 +1,116 @@
+.button {
+  min-height: 2.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 0 var(--space-4);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.button:disabled {
+  opacity: 0.55;
+}
+
+.button--primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+
+.button--primary:not(:disabled):hover {
+  border-color: var(--accent-hover);
+  background: var(--accent-hover);
+}
+
+.button--primary:not(:disabled):active {
+  border-color: var(--accent-active);
+  background: var(--accent-active);
+}
+
+.button--secondary {
+  border-color: var(--border-default);
+  background: var(--surface-elevated);
+  color: var(--text-primary);
+}
+
+.button--secondary:not(:disabled):hover {
+  border-color: var(--border-strong);
+  background: var(--surface-hover);
+}
+
+.button--secondary:not(:disabled):active {
+  background: var(--surface-active);
+}
+
+.button--ghost {
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.button--ghost:not(:disabled):hover {
+  background: var(--surface-hover);
+  color: var(--text-primary);
+}
+
+.button--ghost:not(:disabled):active {
+  background: var(--surface-active);
+}
+
+.button--danger {
+  border-color: var(--danger);
+  background: var(--danger);
+  color: var(--text-inverse);
+}
+
+.button--danger:not(:disabled):hover {
+  border-color: var(--danger-hover);
+  background: var(--danger-hover);
+}
+
+.button--danger:not(:disabled):active {
+  background: var(--danger);
+}
+
+.button--sm {
+  min-height: 1.875rem;
+  gap: var(--space-1);
+  padding-inline: var(--space-3);
+  font-size: var(--text-xs);
+}
+
+.button--md {
+  min-height: 2.25rem;
+}
+
+.button--lg {
+  min-height: 2.75rem;
+  padding-inline: var(--space-5);
+  font-size: var(--text-base);
+}
+
+.button__icon {
+  flex: 0 0 auto;
+}
+
+.button__spinner {
+  flex: 0 0 auto;
+  animation: button-spin 900ms linear infinite;
+}
+
+@keyframes button-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button__spinner {
+    animation: none;
+  }
+}
